@@ -103,7 +103,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 .hero-bg{position:absolute;inset:0;z-index:0}
 .hero-bg video{width:100%;height:100%;object-fit:cover;filter:saturate(.8) contrast(1.15) brightness(.42)}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,6,.2),rgba(5,5,6,.1) 40%,var(--ink) 98%),linear-gradient(90deg,var(--ink) 0,transparent 35%,transparent 65%,var(--ink) 100%),radial-gradient(60% 60% at 50% 60%,rgba(255,26,61,.25),transparent 70%)}
-.word{position:absolute;left:0;right:0;top:12%;z-index:1;text-align:center;font:900 min(25vw,370px)/.8 var(--disp);white-space:nowrap;letter-spacing:-.06em;pointer-events:none;user-select:none}
+.word{position:absolute;left:0;right:0;top:8%;z-index:1;text-align:center;font:900 min(25vw,370px)/.8 var(--disp);white-space:nowrap;letter-spacing:-.06em;pointer-events:none;user-select:none}
 .word span{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(230,232,236,.85) 30%,rgba(110,116,125,.55) 52%,rgba(240,242,245,.75) 60%,rgba(255,26,61,.25) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 20px 60px rgba(0,0,0,.6))}
 .hero-cut{position:relative;z-index:3;align-self:end;justify-self:center;height:min(86vh,940px);aspect-ratio:1097/2600;filter:drop-shadow(0 0 1px rgba(255,26,61,.5)) drop-shadow(0 30px 50px rgba(0,0,0,.7));transform-origin:50% 100%}
 .hero-cut img{width:100%;height:100%;object-fit:contain}
@@ -167,6 +167,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 .chan:nth-child(even){margin-top:46px}
 .chan.c1:nth-child(4){margin-top:0}
 @media(max-width:900px){.chan:nth-child(even){margin-top:24px}}
+
+
+/* his logo */
+.brand .logo{height:38px;width:auto;filter:drop-shadow(0 0 10px rgba(255,26,61,.45))}
+.word{display:flex;justify-content:center}
+.word img{width:min(92vw,1180px);height:auto;opacity:.42;mix-blend-mode:screen;filter:saturate(1.15) drop-shadow(0 0 40px rgba(255,26,61,.35));-webkit-mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(180deg,#000 55%,rgba(0,0,0,.35) 100%);animation:logoBreath 6s ease-in-out infinite}
+@keyframes logoBreath{0%,100%{opacity:.36}50%{opacity:.5}}
+.foot-logo{height:.85em;width:auto;filter:drop-shadow(0 0 30px rgba(255,26,61,.45))}
+@media(max-width:1060px){.word img{width:92vw;opacity:.55}}
 
 /* ticker */
 .ticker{position:relative;z-index:2;overflow:hidden;display:flex;white-space:nowrap;border-block:1px solid var(--line);background:linear-gradient(90deg,#0b0b0e,#140308,#0b0b0e)}
@@ -481,7 +490,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 <!--/PREVIEW-->
 
 <header class="top">
-  <a class="brand" href="#/home" aria-label="LAID3 home"><span class="ball"><i></i><i></i><i></i></span><b class="chrome">LAID3</b></a>
+  <a class="brand" href="#/home" aria-label="LAID3 home"><span class="ball"><i></i><i></i><i></i></span><img class="logo" src="assets/logo.webp" alt="LAID3" width="1674" height="974"></a>
   <nav class="tabs" id="tabs">
     <span class="pill" id="pill"></span>
     <a href="#/home" data-r="home">Home</a>
@@ -501,7 +510,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
 <section class="view" data-view="home">
   <div class="hero" id="hero">
     <div class="hero-bg"><video src="assets/p/mv-9tp1rRKU61c.mp4" poster="assets/p/mv-9tp1rRKU61c.jpg" autoplay muted loop playsinline></video></div>
-    <div class="word" aria-hidden="true"><span>LAID3</span></div>
+    <div class="word" aria-hidden="true"><img src="assets/logo.webp" alt="" width="1674" height="974"></div>
     <div class="flashes" id="flashes" aria-hidden="true"></div><div class="strobe" id="strobe" aria-hidden="true"></div>
     <div class="hero-l">
       <span class="tag"><span class="ball"><i></i><i></i><i></i></span>East St. Louis → Atlanta</span>
@@ -808,7 +817,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opa
       <a class="so" style="--c:#ff0033;--dl:2.4s" href="https://music.youtube.com/playlist?list=OLAK5uy_liAe-cxyZsCwxvW7X1RFgBRnlvhHqyWgU" target="_blank" rel="noopener"><svg class="pi pi-youtubemusic" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm0 19.104c-3.924 0-7.104-3.18-7.104-7.104S8.076 4.896 12 4.896s7.104 3.18 7.104 7.104-3.18 7.104-7.104 7.104zm0-13.332c-3.432 0-6.228 2.796-6.228 6.228S8.568 18.228 12 18.228s6.228-2.796 6.228-6.228S15.432 5.772 12 5.772zM9.684 15.54V8.46L15.816 12l-6.132 3.54z"/></svg><span><b>YouTube Music</b>Full album</span></a>
       <a class="so" style="--c:#ff1a3d;--dl:2.8s" href="#/book"><svg class="pi pi-threads" aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span><b>Book Laid3</b>Boss Lady 365</span></a>
     </div>
-    <div class="foot-big"><span class="ball"><i></i><i></i><i></i></span><span class="chrome">LAID3</span></div>
+    <div class="foot-big"><span class="ball"><i></i><i></i><i></i></span><img class="foot-logo" src="assets/logo.webp" alt="LAID3" width="1674" height="974" loading="lazy"></div>
     <div class="foot-row"><span>© <span class="yr"></span> Laid3 · Management &amp; bookings: Boss Lady 365 Entertainment</span><span>Music previews courtesy of Apple Music</span></div>
   </footer>
 </template>
